@@ -1,0 +1,29 @@
+# Dependencias de Node
+node_modules/
+dist/
+.angular/
+*.js.map
+
+# PHP
+backend/vendor/
+backend/composer.lock
+*.env
+
+# Base de datos / credenciales
+backend/config/database.php
+*.sql.bak
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
