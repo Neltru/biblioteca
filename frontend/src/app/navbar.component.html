@@ -1,0 +1,19 @@
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="navbar-brand">
+      <h2>📚 Biblioteca</h2>
+    </div>
+    <div class="navbar-menu" [class.active]="menuOpen">
+      <a href="/" class="nav-link">Inicio</a>
+      <a href="/catalogo" class="nav-link">Catálogo</a>
+      <a href="/reservas" class="nav-link">Mis Reservas</a>
+      <a href="/cuenta" class="nav-link">Mi Cuenta</a>
+      <button class="btn-login">Ingresar</button>
+    </div>
+    <button class="hamburger" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>

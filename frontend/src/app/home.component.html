@@ -1,0 +1,28 @@
+<div class="home">
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Biblioteca Universitaria</h1>
+      <p>Acceso a miles de libros y recursos digitales</p>
+      <input type="text" class="search-box" placeholder="Buscar libros..." />
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Nuestros Servicios</h2>
+    <div class="features-grid">
+      <div *ngFor="let feature of features" class="feature-card">
+        <div class="icon">{{ feature.icon }}</div>
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.description }}</p>
+        <button class="btn-feature">Acceder</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="info">
+    <div class="info-box">
+      <h3>📖 Acerca de Nosotros</h3>
+      <p>La Biblioteca Universitaria es el corazón académico de nuestra institución, proporcionando acceso a recursos educativos de calidad para estudiantes y profesores.</p>
+    </div>
+  </section>
+</div>
